@@ -1,0 +1,14 @@
+repository:
+  type: monorepo
+  purpose: multi-stack project workspace
+  stacks:
+    - laravel
+    - springboot
+    - python
+    - shell
+
+projects:
+  laravel: []
+  springboot: []
+  python: []
+  shell: []
