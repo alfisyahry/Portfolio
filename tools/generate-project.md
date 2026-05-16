@@ -1,6 +1,6 @@
-# Generate Project Prompt
+# Project Request Template
 
-Use this prompt when asking Codex to generate a new project in this monorepo.
+Use this request format when adding a new project in this monorepo.
 
 ```text
 Generate a new [STACK] project named [PROJECT_NAME] inside [TARGET_PATH]. Purpose: [PURPOSE]. Use [DATABASE] if needed. Add README.md, environment example, basic setup instructions, and update PROJECTS.md and PROJECTS.yaml. Do not modify unrelated projects.
@@ -24,6 +24,6 @@ Generate a new Laravel project named admin-dashboard inside laravel/apps/admin-d
 Generate a new Spring Boot project named auth-service inside springboot/services/auth-service. Purpose: authentication API service. Use PostgreSQL if needed. Add README.md, environment example, basic setup instructions, and update PROJECTS.md and PROJECTS.yaml. Do not modify unrelated projects.
 ```
 
-## Codex Requirements
+## Requirements
 
-Codex must read the root `AGENTS.md`, the stack-specific `AGENTS.md`, and the standards in `docs/standards/` before generating the project.
+Review the standards in `docs/standards/` before creating the project.

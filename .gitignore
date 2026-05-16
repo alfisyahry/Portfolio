@@ -1,7 +1,18 @@
 # Environment and secrets
+AGENTS.md
+AGENTS.override.md
+.agents.md
+.codex/
+codex-instructions.md
+prompt.md
+prompts/
+ai-instructions.md
+internal-instructions.md
+*.local.md
 .env
 .env.*
 !.env.example
+!.env.*.example
 *.pem
 *.key
 *.crt

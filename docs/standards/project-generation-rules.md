@@ -1,10 +1,10 @@
 # Project Generation Rules
 
-Codex must follow these rules when generating a new project.
+Follow these rules when adding a new project.
 
 ## Required Inputs
 
-Codex must ask for or infer:
+Confirm or infer:
 
 - Stack
 - Project name
@@ -13,7 +13,7 @@ Codex must ask for or infer:
 - Main features
 - Target folder
 
-If a missing input would cause an unsafe or unclear project structure, Codex must ask before generating.
+If a missing input would cause an unsafe or unclear project structure, clarify it before creating files.
 
 ## Required Actions
 

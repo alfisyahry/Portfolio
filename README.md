@@ -1,14 +1,13 @@
 # Portfolio Monorepo Workspace
 
-This repository is a multi-stack workspace for projects that will be generated gradually by Codex. It is prepared for Laravel applications, Spring Boot services, Python projects or scripts, and shell automation.
+This repository is a public portfolio workspace for multi-stack development tools and future application projects. It is organized for Laravel applications, Spring Boot services, Python projects or scripts, and shell automation.
 
-No full application has been generated yet. This first setup only defines folder structure, naming standards, templates, documentation, and repository governance.
+The repository is structured to keep each stack isolated, documented, and easy to expand without mixing dependencies or configuration between projects.
 
 ## Repository Structure
 
 ```text
 /
-├── AGENTS.md
 ├── README.md
 ├── PROJECTS.md
 ├── PROJECTS.yaml
@@ -43,19 +42,19 @@ No full application has been generated yet. This first setup only defines folder
 ## Adding A New Project
 
 1. Create a new branch for the project, for example `feat/create-auth-service`.
-2. Read the root `AGENTS.md` and the stack-specific `AGENTS.md`.
+2. Review the standards in `docs/standards/`.
 3. Choose the correct target folder for the stack.
-4. Generate only one project per branch unless explicitly requested.
+4. Add only one project per branch unless a larger scope is explicitly needed.
 5. Add project documentation and safe environment examples.
 6. Update `PROJECTS.md` and `PROJECTS.yaml`.
 7. Validate that no secrets, real `.env` files, or unrelated project changes were added.
 
-## Workflow With Codex
+## Workflow
 
-Ask Codex to generate projects using the standard prompt in `tools/generate-project.md`. Each generated project must remain isolated inside its stack folder and must follow the naming, environment, security, and Git rules in `docs/standards/`.
+Use the request format in `tools/generate-project.md` when adding a new project. Each project must remain isolated inside its stack folder and must follow the naming, environment, security, and Git rules in `docs/standards/`.
 
-Codex must not create Laravel, Spring Boot, Python, or shell projects directly in the repository root.
+Laravel, Spring Boot, Python, and shell projects must not be placed directly in the repository root.
 
 ## Current Status
 
-This repository currently contains workspace structure and governance only. Projects will be generated one by one in future branches.
+This repository contains workspace structure, documentation, templates, and shell tooling. Additional projects should be added one by one in focused branches.

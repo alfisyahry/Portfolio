@@ -1,13 +1,12 @@
 # Architecture Notes
 
-This repository is organized by technology stack. Each stack has its own project folder, templates, and Codex instructions.
+This repository is organized by technology stack. Each stack has its own project folder, templates, and documentation.
 
 The repository root is for governance only:
 
 - Global documentation
 - Project inventory
 - Shared templates
-- Codex instructions
 - Tooling notes
 
 Application code belongs only in stack-specific project folders:
