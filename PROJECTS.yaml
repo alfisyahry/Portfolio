@@ -11,4 +11,92 @@ projects:
   laravel: []
   springboot: []
   python: []
-  shell: []
+  shell:
+    - name: OneShotBackup
+      slug: oneshotbackup
+      path: shell/scripts/oneshotbackup
+      type: "Backup tool"
+      status: MVP
+      command: oneshotbackup
+      tagline: "Backup terenkripsi dalam 1 perintah"
+      description: "Backup folder/file dengan enkripsi AES-256, upload opsional ke rclone, dan rotasi backup otomatis."
+      license: MIT
+      defensive_only: true
+      dry_run: true
+    - name: RansomGuard
+      slug: ransomguard
+      path: shell/scripts/ransomguard
+      type: "Security tool"
+      status: MVP
+      command: ransomguard
+      tagline: "Deteksi ransomware sebelum terlambat"
+      description: "Monitor perubahan file secara real-time, deteksi pola enkripsi massal, kirim notifikasi, dan lakukan safe response non-destruktif."
+      license: MIT
+      defensive_only: true
+      dry_run: true
+    - name: SecuAudit
+      slug: secuaudit
+      path: shell/scripts/secuaudit
+      type: "Security tool"
+      status: MVP
+      command: secuaudit
+      tagline: "Audit keamanan server Linux dalam 1 menit"
+      description: "Audit cepat konfigurasi keamanan Linux server seperti SSH, firewall, user root, permission file penting, update status, port terbuka, dan service aktif."
+      license: MIT
+      defensive_only: true
+      dry_run: true
+    - name: KeyVault
+      slug: keyvault
+      path: shell/scripts/keyvault
+      type: "Security tool"
+      status: MVP
+      command: keyvault
+      tagline: "Kelola SSH key seperti pro"
+      description: "Generate, backup, inventory, rotate, dan revoke SSH key secara aman dengan vault terenkripsi lokal."
+      license: MIT
+      defensive_only: true
+      dry_run: true
+    - name: BackupVerify
+      slug: backupverify
+      path: shell/scripts/backupverify
+      type: "Backup tool"
+      status: MVP
+      command: backupverify
+      tagline: "Jangan percaya backup sebelum diuji"
+      description: "Test restore backup ke temporary directory, cek integritas file, checksum, struktur folder, dan hasilkan laporan."
+      license: MIT
+      defensive_only: true
+      dry_run: true
+    - name: GhostBackup
+      slug: ghostbackup
+      path: shell/scripts/ghostbackup
+      type: "Backup + Security tool"
+      status: MVP
+      command: ghostbackup
+      tagline: "Backup terenkripsi sebelum hapus data sensitif"
+      description: "Backup terenkripsi file sensitif lalu hapus file asli secara aman hanya jika user memberi konfirmasi eksplisit."
+      license: MIT
+      defensive_only: true
+      dry_run: true
+    - name: MultiSync
+      slug: multisync
+      path: shell/scripts/multisync
+      type: "Backup tool"
+      status: MVP
+      command: multisync
+      tagline: "Backup ke banyak cloud dalam satu perintah"
+      description: "Sinkronisasi backup ke beberapa remote rclone seperti Google Drive, Dropbox, OneDrive, Mega, pCloud, S3-compatible storage, dan remote lain yang tersedia di rclone."
+      license: MIT
+      defensive_only: true
+      dry_run: true
+    - name: IncidentKit
+      slug: incidentkit
+      path: shell/scripts/incidentkit
+      type: "Security tool"
+      status: MVP
+      command: incidentkit
+      tagline: "Toolkit darurat untuk incident response"
+      description: "Kumpulkan log, proses aktif, koneksi jaringan, user login, service aktif, cron, file yang baru berubah, dan metadata sistem dalam satu paket laporan."
+      license: MIT
+      defensive_only: true
+      dry_run: true

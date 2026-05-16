@@ -1,7 +1,12 @@
 # Project Inventory
 
-This inventory is intentionally empty at setup time. Add one row for each generated project.
-
 | Stack | Project Name | Path | Type | Status | Description | Owner | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| _TBD_ | _TBD_ | _TBD_ | _TBD_ | _planned_ | _TBD_ | _TBD_ | _TBD_ |
+| Shell | OneShotBackup | `shell/scripts/oneshotbackup` | Backup tool | MVP | Backup folder/file dengan enkripsi AES-256, upload opsional ke rclone, dan rotasi backup otomatis. | Maintainers | Defensive-only bash project with docs, tests, and safe config example. |
+| Shell | RansomGuard | `shell/scripts/ransomguard` | Security tool | MVP | Monitor perubahan file secara real-time, deteksi pola enkripsi massal, kirim notifikasi, dan lakukan safe response non-destruktif. | Maintainers | Defensive-only bash project with docs, tests, and safe config example. |
+| Shell | SecuAudit | `shell/scripts/secuaudit` | Security tool | MVP | Audit cepat konfigurasi keamanan Linux server seperti SSH, firewall, user root, permission file penting, update status, port terbuka, dan service aktif. | Maintainers | Defensive-only bash project with docs, tests, and safe config example. |
+| Shell | KeyVault | `shell/scripts/keyvault` | Security tool | MVP | Generate, backup, inventory, rotate, dan revoke SSH key secara aman dengan vault terenkripsi lokal. | Maintainers | Defensive-only bash project with docs, tests, and safe config example. |
+| Shell | BackupVerify | `shell/scripts/backupverify` | Backup tool | MVP | Test restore backup ke temporary directory, cek integritas file, checksum, struktur folder, dan hasilkan laporan. | Maintainers | Defensive-only bash project with docs, tests, and safe config example. |
+| Shell | GhostBackup | `shell/scripts/ghostbackup` | Backup + Security tool | MVP | Backup terenkripsi file sensitif lalu hapus file asli secara aman hanya jika user memberi konfirmasi eksplisit. | Maintainers | Defensive-only bash project with docs, tests, and safe config example. |
+| Shell | MultiSync | `shell/scripts/multisync` | Backup tool | MVP | Sinkronisasi backup ke beberapa remote rclone seperti Google Drive, Dropbox, OneDrive, Mega, pCloud, S3-compatible storage, dan remote lain yang tersedia di rclone. | Maintainers | Defensive-only bash project with docs, tests, and safe config example. |
+| Shell | IncidentKit | `shell/scripts/incidentkit` | Security tool | MVP | Kumpulkan log, proses aktif, koneksi jaringan, user login, service aktif, cron, file yang baru berubah, dan metadata sistem dalam satu paket laporan. | Maintainers | Defensive-only bash project with docs, tests, and safe config example. |
